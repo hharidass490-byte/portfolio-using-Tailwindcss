@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-5 py-4 flex flex-wrap justify-between items-center">
+            <h1 class="text-xl font-bold"></h1>
+
+            <button class="md:hidden" onclick="toggleMenu()">☰ Menu</button>
+
+            <div id="menu" class="hidden w-full md:w-auto md:flex gap-6 mt-3 md:mt-0">
+                <a href="#about"
+                    class="relative block w-fit transition-colors hover:text-yellow-400 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-yellow-400 after:transition-all after:duration-300 hover:after:w-full">About</a>
+                <a href="#skills"
+                    class="relative block w-fit transition-colors hover:text-yellow-400 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-yellow-400 after:transition-all after:duration-300 hover:after:w-full">Skills</a>
+                <a href="#projects"
+                    class="relative block w-fit transition-colors hover:text-yellow-400 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-yellow-400 after:transition-all after:duration-300 hover:after:w-full">Projects</a>
+                <a href="#contact"
+                    class="relative block w-fit transition-colors hover:text-yellow-400 after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-yellow-400 after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-slate-900 text-white">
+        <div
+            class="max-w-5xl mx-auto px-5 py-16 flex flex-col-reverse md:flex-row items-center justify-between gap-10 text-center md:text-left">
+            <div>
+                <h2 class="text-4xl md:text-6xl font-bold">Hi, I’m HARIDASS .V</h2>
+                <p class="text-yellow-400 text-xl mt-3 animate-pulse motion-reduce:animate-none mb-2">Front-End
+                    Developer</p>
+                <a href="#projects"
+                    class="bg-yellow-400 text-slate-900 font-semibold px-5 py-3 rounded-lg hover:bg-yellow-300 inline-block transition duration-300 hover:scale-105 active:scale-95 motion-reduce:transform-none ">My
+                    projects</a>
+                <a href="#contact" class="ml-4 underline">Contact me</a>
+            </div>
+
+            <div class="relative p-2">
+                <div
+                    class="absolute inset-0 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-blue-500 animate-spin [animation-duration:6s] motion-reduce:animate-none">
+                </div>
+                <img src="me.jpeg" alt="My photo"
+                    class="relative w-56 h-56 md:w-72 md:h-72 rounded-full object-cover border-4 border-slate-900 bg-slate-700 transition duration-500 hover:scale-105">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="max-w-5xl mx-auto px-5 py-16 text-center">
+        <h2 class="text-3xl font-bold mb-8 text-center">About Me</h2>
+        <p class="max-w-2xl mx-auto">I am Haridass V, a third-year B.Tech student in Artificial Intelligence and Data
+            Science at N.S.N. College of Engineering and Technology, with a CGPA of 8.1. I have a basic knowledge of
+            Python and front-end development, including HTML, CSS and JavaScript. I am currently learning AI Full-Stack
+            Development at Error Makes Clever to strengthen my technical skills and build practical, AI-powered
+            applications. </p>
+        <div class="grid gap-6 mt-10 text-left md:grid-cols-3">
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-lg font-bold mb-2">Education</h3>
+                <p>B.TECH in ARTIFICIAL INTELLIGENCE ANF DATA SCIENCE<br>N.S.N.College of Engineering and Technology,
+                    2024 – 2028</p>
+            </div>
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-lg font-bold mb-2">What I do</h3>
+                <p>Learning AI-Full Stack Web development AT ERROR MAKES CLEVER</p>
+            </div>
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-lg font-bold mb-2">My goal</h3>
+                <p>To join a team as a front-end intern or junior developer and keep learning.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="max-w-5xl mx-auto px-5 py-16 text-center">
+        <h2 class="text-3xl font-bold mb-8 text-center">Skills</h2>
+        <div class="flex flex-wrap justify-center gap-3">
+            <span
+                class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">HTML</span>
+            <span
+                class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">CSS</span>
+            <span
+                class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">JavaScript</span>
+            <span
+                class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">Tailwind
+                CSS</span>
+            <span
+                class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">Git</span>
+        </div>
+        <div class="grid gap-6 mt-10 text-left md:grid-cols-3">
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-lg font-bold mb-2">Front end</h3>
+                <p>HTML forms and semantics, CSS layouts with Flexbox and Grid, JavaScript DOM and events.</p>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-lg font-bold mb-2">Tools</h3>
+                <p>Git and GitHub for version control, VS Code for coding and browser DevTools for debugging.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="max-w-5xl mx-auto px-5 py-16">
+        <h2 class="text-3xl font-bold mb-8 text-center">Projects</h2>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Task Manager</h3>
+                <p class="my-3">A sample team task board that keeps everyone’s work in one place, so nothing gets lost
+                    in chat messages.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Login with member and admin roles</li>
+                    <li>Create, assign and track tasks</li>
+                    <li>To do, Doing and Done columns</li>
+                </ul>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">React</span>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">Node.js</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Weather App</h3>
+                <p class="my-3">Search any city to check its current weather, using data from a public weather API.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Temperature, humidity and wind</li>
+                    <li>Friendly message for unknown cities</li>
+                    <li>Works well on mobile</li>
+                </ul>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">Python</span>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">API</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Café Website</h3>
+                <p class="my-3">A one-page site that helps visitors see what a café serves and when it is open.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Menu with prices</li>
+                    <li>Opening hours and location</li>
+                    <li>Layout for all screen sizes</li>
+                </ul>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">HTML</span>
+                <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full transition duration-300 hover:-translate-y-1 hover:bg-blue-600 hover:text-white">CSS</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Expense Tracker</h3>
+                <p class="my-3">A simple money diary that shows where your budget goes each month.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Add and delete entries</li>
+                    <li>Automatic balance calculation</li>
+                    <li>Data saved in the browser</li>
+                </ul>
+                <span class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">Python</span> <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">localStorage</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Quiz App</h3>
+                <p class="my-3">A timed multiple-choice quiz that gives instant feedback after each answer.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Countdown timer</li>
+                    <li>Score at the end</li>
+                    <li>Restart without reloading</li>
+                </ul>
+                <span class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">JavaScript</span>
+                <span class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">C</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+            <div
+                class="bg-white p-6 rounded-xl shadow hover:shadow-lg hover:-translate-y-1 transition motion-reduce:transform-none">
+                <h3 class="text-xl font-bold">Online Store UI</h3>
+                <p class="my-3">The front end of a small shop, focused on easy browsing and a clear cart.</p>
+                <ul class="list-disc pl-5 mb-4 text-sm text-slate-600 space-y-1">
+                    <li>Product grid with category filter</li>
+                    <li>Add and remove cart items</li>
+                    <li>Running total price</li>
+                </ul>
+                <span class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">HTML</span> <span
+                    class="inline-block bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">JavaScript</span>
+                <a href="#" class="block mt-4 text-blue-600 underline">View project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="max-w-5xl mx-auto px-5 py-16">
+        <h2 class="text-3xl font-bold mb-8 text-center">Contact Me</h2>
+        <p class="text-center mb-2">I’m open to internships, junior roles and small freelance work.</p>
+        <p class="text-center mb-8">Email: <a href="mailto:hharidass@gmail.com"
+                class="text-blue-600 underline">hharidass490@gmail<form
+                    class="bg-white p-6 rounded-xl shadow hover:shadow-lg max-w-lg mx-auto space-y-4"
+                    onsubmit="sendMessage(event)">
+                    <input id="name" type="text" placeholder="Your name" aria-label="Your name"
+                        class="w-full border border-slate-300 rounded-lg p-3 transition focus:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        required>
+                    <input type="email" placeholder="Your email" aria-label="Your email"
+                        class="w-full border border-slate-300 rounded-lg p-3 transition focus:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        id="email" required>
+                    <textarea id="message" rows="4" placeholder="Your message" aria-label="Your message"
+                        class="w-full border border-slate-300 rounded-lg p-3 transition focus:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        required></textarea>
+                    <button type="submit"
+                        class="bg-yellow-400 text-slate-900 font-semibold px-5 py-3 rounded-lg hover:bg-yellow-300 inline-block transition duration-300 hover:scale-105 active:scale-95 motion-reduce:transform-none w-full">Send</button>
+                </form>
+    </section>
+
+    <footer class="bg-slate-900 text-white text-center py-6">
+        <p>© 2026 HARIDASS V</p>
+        <div class="flex justify-center gap-5 mt-3">
+            <a href="https://github.com/hharidass490-byte" class="hover:text-yellow-400">GitHub</a>
+            <a href="https://www.linkedin.com/in/haridass-v-90b2a4334 ">LinkedIn</a>
+            <a href="mailto:hharidass490@gmail.com" class="hover:text-yellow-400">Email</a>
+        </div>
+    </footer>
+
+    <a href="#" aria-label="Back to top"
+        class="fixed bottom-5 right-5 rounded-full bg-yellow-400 px-4 py-2 font-bold text-slate-900 shadow-lg animate-bounce motion-reduce:animate-none">↑</a>
+
+</body>
+
+</html>
